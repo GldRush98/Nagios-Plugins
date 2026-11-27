@@ -1,6 +1,8 @@
 # Nagios-Plugins
 A plugin or two I've written or modified for use in Nagios
 
+**check_apache_serverstatus.pl** - [*Linux*] Checks an apache /server-status url provided by mod_status. Updated to support https urls and modern Apache outputs.
+
 **check_bgp.sh**	- [*Linux*] Check the bgp peer values of the vyatta software router. Useful for monitoring peer connections and can indicate peering issues if the value is not what you expect.
 
 **check_exchange_oauth.ps1** - [*Windows*] Checks the special Exchange OAuth certificate's expiration date. This certificate is a special internal certificate Exchange servers use for backend admin functions and mail flow. If this certificate unexpectedly expires, things will break.
